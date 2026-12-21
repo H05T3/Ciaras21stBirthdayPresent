@@ -4,8 +4,11 @@ import './App.css'
 import React from 'react'
 import FirstMoments from "./components/firstMoments.jsx"
 import Hero from "./components/hero.jsx"
+import Achievements from './components/achievements.jsx'
+import Now from './components/now.jsx';
+import EndingOne from './components/End.jsx';
 import { useState } from 'react';
-const pages = [Hero, FirstMoments];
+const pages = [Hero, FirstMoments, Achievements, Now, EndingOne];
 
 const App = () => {
     const [pageIndex, setPageIndex] = useState(0);
@@ -14,10 +17,12 @@ const App = () => {
         if (pageIndex < pages.length -1){
             setPageIndex(pageIndex + 1);
         }
+        window.scrollTo(0,0)
     };
 
     const goBack = () => {
         if (pageIndex > 0) setPageIndex(pageIndex -1);
+        window.scrollTo(0,0)
     };
 
     return (

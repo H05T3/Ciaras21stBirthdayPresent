@@ -14,8 +14,16 @@
   border-radius: 10px;
   margin-inline: 20px;
 }
+.page p{
+  color:#ffffff
+
+}
+.page h1{
+  line-height: 40px;
+}
 .page h2{
-  color:#000000
+  line-height: 30px;
+  color:#ffffff
 }
 
 .page-hero {

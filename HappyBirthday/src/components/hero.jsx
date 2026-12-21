@@ -15,10 +15,10 @@ const Hero = ({onNext}) => {
             </div>
             <div className="Start-Recap">
                 <h2>
-                    I hope you are having a beautiful, and fun day so far baby!
+                    I hope you are having a beautiful, and fun day so far!
                 </h2>
                 <p> 
-                    I love you baby and I wanted to establish a website to commemerate you, and honour your life! 
+                    I love you and I wanted to establish a website to commemerate you, and honour your life! 
                 </p>
                 <p>
                     This website isn't fully complete really, and is very rushed, so i'm sorry if it isn't the best of my work that you've seen,
@@ -29,8 +29,8 @@ const Hero = ({onNext}) => {
                     through this website! When you are ready, click the button below to see the next page!
                 </p>
             </div>
-            <div className="ClickME-card">
-                <button type = "button" onClick={onNext}>CLICK ME!!!</button>
+            <div className="button">
+                <button onClick={onNext}>Start</button>
             </div>
         </div>
         </>
