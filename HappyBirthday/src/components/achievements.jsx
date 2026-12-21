@@ -6,7 +6,7 @@ import start from '../assets/KungFu/startOfAJourney.JPG';
 import training from '../assets/KungFu/prodigyInTraining.JPG';
 import beforeBlackBelt from '../assets/KungFu/beforeTheGreatestAchievement.JPG';
 import blackBelt from '../assets/KungFu/blackBelt.JPG';
-import whiteBelt from '../assets/KungFu/whiteBelt.JPG';
+import whiteBelt from '../assets/KungFu/WhiteBelt.JPG';
 //fashion
 import culturalDress from '../assets/Fashionista/Cultural.JPG';
 import chinita from '../assets/Fashionista/Chinita.JPG';
@@ -19,7 +19,7 @@ import schoolDay from '../assets/Fashionista/SchoolDay.JPG';
 //Skater
 import icecold from '../assets/Skater/bornToTheCold.JPG';
 import NotOnlyIce from '../assets/Skater/NotOnlyIce.JPG';
-import Best from '../assets/Skater/best.JPG';
+import Best from '../assets/Skater/Best.JPG';
 const Achievements = ({onNext,onBack}) =>{
     return(
     <>

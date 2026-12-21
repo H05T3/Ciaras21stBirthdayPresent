@@ -7,8 +7,8 @@ import raver2 from '../assets/Now/raver2.jpg';
 import raver3 from '../assets/Now/raver3.png';
 import raver4 from '../assets/Now/raver4.png';
 //fashion
-import fashion1 from '../assets/Now/fashion1.JPG';
-import fashion2 from '../assets/Now/fashion2.jpg';
+import fashion1 from '../assets/Now/fashion1.jpg';
+import fashion2 from '../assets/Now/fashion2.JPG';
 import fashion3 from '../assets/Now/fashion3.jpg';
 import fashion4 from '../assets/Now/fashion4.JPEG';
 //cute

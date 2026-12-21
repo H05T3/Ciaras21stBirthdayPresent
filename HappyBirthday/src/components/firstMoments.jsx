@@ -2,7 +2,7 @@ import React from "react";
 import  "./style.css";
 import { useEffect, useState } from "react";
 import ultrasound from '../assets/Youth/ultrasound.JPG';
-import justABaby1 from '../assets/Youth/justABaby.JPG';
+import justABaby1 from '../assets/Youth/JustABaby.JPG';
 import justABaby2 from '../assets/Youth/JustABabyAgain.JPG'
 import justABaby3 from '../assets/Youth/RedDress.JPG'
 import justABaby4 from '../assets/Youth/OhCiara.JPG'
