@@ -1,13 +1,13 @@
 import React from "react";
 import  "./style.css";
 import { useEffect, useState } from "react";
-import ultrasound from '../assets/Youth/ultrasound.jpg';
-import justABaby1 from '../assets/Youth/justABaby.jpg';
-import justABaby2 from '../assets/Youth/JustABabyAgain.jpg'
-import justABaby3 from '../assets/Youth/RedDress.jpg'
-import justABaby4 from '../assets/Youth/OhCiara.jpg'
-import justABaby5 from '../assets/Youth/AwwwSoCute!.jpg'
-import justABaby6 from '../assets/Youth/Aww.jpg'
+import ultrasound from '../assets/Youth/ultrasound.JPG';
+import justABaby1 from '../assets/Youth/justABaby.JPG';
+import justABaby2 from '../assets/Youth/JustABabyAgain.JPG'
+import justABaby3 from '../assets/Youth/RedDress.JPG'
+import justABaby4 from '../assets/Youth/OhCiara.JPG'
+import justABaby5 from '../assets/Youth/AwwwSoCute!.JPG'
+import justABaby6 from '../assets/Youth/Aww.JPG'
 
 const Birth_Date = new Date("2005-12-21T00:00:00");
 function getElapsedSince(startDate){
