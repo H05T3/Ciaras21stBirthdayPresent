@@ -7,12 +7,12 @@ import raver2 from '../assets/Now/raver2.jpg';
 import raver3 from '../assets/Now/raver3.png';
 import raver4 from '../assets/Now/raver4.png';
 //fashion
-import fashion1 from '../assets/Now/fashion1.jpg';
+import fashion1 from '../assets/Now/fashion1.JPG';
 import fashion2 from '../assets/Now/fashion2.jpg';
 import fashion3 from '../assets/Now/fashion3.jpg';
-import fashion4 from '../assets/Now/fashion4.jpeg';
+import fashion4 from '../assets/Now/fashion4.JPEG';
 //cute
-import cute from '../assets/Now/cute.jpeg';
+import cute from '../assets/Now/cute.JPEG';
 const Now = ({onNext,onBack}) => {
     return(
         <>

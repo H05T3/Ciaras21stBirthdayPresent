@@ -2,27 +2,24 @@ import React from "react";
 import  "./style.css";
 import { useEffect, useState } from "react";
 //Taekwando
-import start from '../assets/KungFu/startOfAJourney.jpg';
-import training from '../assets/KungFu/prodigyInTraining.jpg';
-import beforeBlackBelt from '../assets/KungFu/beforeTheGreatestAchievement.jpg';
-import blackBelt from '../assets/KungFu/blackBelt.jpg';
-import whiteBelt from '../assets/KungFu/whiteBelt.jpg';
+import start from '../assets/KungFu/startOfAJourney.JPG';
+import training from '../assets/KungFu/prodigyInTraining.JPG';
+import beforeBlackBelt from '../assets/KungFu/beforeTheGreatestAchievement.JPG';
+import blackBelt from '../assets/KungFu/blackBelt.JPG';
+import whiteBelt from '../assets/KungFu/whiteBelt.JPG';
 //fashion
-import culturalDress from '../assets/Fashionista/Cultural.jpg';
-import chinita from '../assets/Fashionista/Chinita.jpg';
-import culture from '../assets/Fashionista/Culture.jpg';
-import iconic from '../assets/Fashionista/FashionIcon.jpg';
-import bieberFever from '../assets/Fashionista/BieberFever.jpg';
-import bieberFan1000 from '../assets/Fashionista/OkJustin.jpg';
-import iconic2 from '../assets/Fashionista/RecreatingTheLook.jpg';
-import schoolDay from '../assets/Fashionista/SchoolDay.jpg';
-//Traveler
-import aura1 from '../assets/Fashionista/Aura.jpg';
-import aura2 from '../assets/Fashionista/Trip.jpg';
+import culturalDress from '../assets/Fashionista/Cultural.JPG';
+import chinita from '../assets/Fashionista/Chinita.JPG';
+import culture from '../assets/Fashionista/Culture.JPG';
+import iconic from '../assets/Fashionista/FashionIcon.JPG';
+import bieberFever from '../assets/Fashionista/BieberFever.JPG';
+import bieberFan1000 from '../assets/Fashionista/OkJustin.JPG';
+import iconic2 from '../assets/Fashionista/RecreatingTheLook.JPG';
+import schoolDay from '../assets/Fashionista/SchoolDay.JPG';
 //Skater
-import icecold from '../assets/Skater/bornToTheCold.jpg';
-import NotOnlyIce from '../assets/Skater/NotOnlyIce.jpg';
-import Best from '../assets/Skater/best.jpg';
+import icecold from '../assets/Skater/bornToTheCold.JPG';
+import NotOnlyIce from '../assets/Skater/NotOnlyIce.JPG';
+import Best from '../assets/Skater/best.JPG';
 const Achievements = ({onNext,onBack}) =>{
     return(
     <>
