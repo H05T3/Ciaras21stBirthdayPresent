@@ -106,7 +106,7 @@ const Achievements = ({onNext,onBack}) =>{
                 <div className="Image-Box">
                     <img src = {bieberFan1000}/>
                 </div>
-                <p> And to finish it all, lets see what you brought to school one day!</p>\
+                <p> And to finish it all, lets see what you brought to school one day!</p>
                 <div className="Image-Box">
                     <img src = {schoolDay}/>
                 </div>
