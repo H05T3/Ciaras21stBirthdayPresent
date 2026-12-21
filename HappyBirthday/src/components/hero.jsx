@@ -1,13 +1,17 @@
 import React from "react";
 import './styleHero.css';
 import { useState } from "react";
-//import Page1 from "./firstMoments";
-
+import number1 from '../assets/number1.png';
+import number2 from '../assets/number2.png';
 
 const Hero = ({onNext}) => {
     return(
         <>
         <div className = "page">
+            <div className="birthday">
+                <img src ={number2}/>
+                <img src ={number1}/>
+            </div>
             <div className="Welcome">
                 <h1>
                     Happy Birthday Ciara!!!
@@ -28,9 +32,12 @@ const Hero = ({onNext}) => {
                     I've asked your parents to send me some photos of you, and some key moments in your life that I wanted to show here,
                     through this website! When you are ready, click the button below to see the next page!
                 </p>
+                <p>
+                    I also used your favorite colors to decorate what the website should look like, I hope it's not too bad!
+                </p>
             </div>
-            <div className="button">
-                <button onClick={onNext}>Start</button>
+            <div>
+                <button className="button" onClick={onNext}>Start</button>
             </div>
         </div>
         </>
