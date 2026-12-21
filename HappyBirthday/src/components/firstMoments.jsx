@@ -1,5 +1,6 @@
 import React from "react";
 import  "./style.css";
+import './styleHero.css'
 import { useEffect, useState } from "react";
 import ultrasound from '../assets/Youth/ultrasound.JPG';
 import justABaby1 from '../assets/Youth/JustABaby.JPG';

@@ -1,5 +1,6 @@
 import React from "react";
 import  "./style.css";
+import './styleHero.css'
 import { useEffect, useState } from "react";
 //Taekwando
 import start from '../assets/KungFu/startOfAJourney.JPG';

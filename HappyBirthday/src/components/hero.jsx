@@ -1,5 +1,6 @@
 import React from "react";
 import './styleHero.css';
+import './style.css'
 import { useState } from "react";
 import number1 from '../assets/number1.png';
 import number2 from '../assets/number2.png';

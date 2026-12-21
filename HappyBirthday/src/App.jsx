@@ -2,6 +2,8 @@
 import './App.css'
 //import smth from "./smth"
 import React from 'react'
+import './components/styleHero.css'
+import './components/style.css'
 import FirstMoments from "./components/firstMoments.jsx"
 import Hero from "./components/hero.jsx"
 import Achievements from './components/achievements.jsx'

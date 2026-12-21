@@ -1,5 +1,6 @@
 import React from "react";
 import  "./style.css";
+import './styleHero.css'
 import { useEffect, useState } from "react";
 //raver images
 import raver1 from '../assets/Now/raver1.jpg';

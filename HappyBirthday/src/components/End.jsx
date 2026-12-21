@@ -1,5 +1,6 @@
 import React from "react";
 import  "./style.css";
+import './styleHero.css'
 import { useEffect, useState } from "react";
 import thumbsup from '../assets/thumbs-up.png';
 
