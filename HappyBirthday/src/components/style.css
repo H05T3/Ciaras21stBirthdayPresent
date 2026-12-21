@@ -1,0 +1,30 @@
+.Image-Box img{
+    width:300px;
+    height:500px;
+    object-fit: cover;
+}
+.Image-Box{
+    background-color: #CE64FF;
+    padding:16px;
+    border-radius:16px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    max-width: 330px;
+    margin: 20px auto;
+    text-align: center;
+}
+.Image-Box p{
+    text-decoration-color: black;
+}
+.Timer{
+    background-color: #6A00A8;
+    padding:16px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    max-width: 330px;
+    margin: 20px auto;
+    text-align: center;
+    color:#E8B5FF;
+}
+.General-Box{
+
+}
