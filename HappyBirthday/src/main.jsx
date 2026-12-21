@@ -1,6 +1,8 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
+import './components/styleHero.css'
+import './components/style.css'
 import App from './App.jsx'
 
 createRoot(document.getElementById('root')).render(
