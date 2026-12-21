@@ -1,8 +1,18 @@
 .page {
     min-height: 100vh;
     padding: 32px 20px;
-    background-color: #E8B5FF;
+    background-color: #180A2E;
     color: #000000
+}
+.button{
+  background-color: #A87BEC;
+  color: #ede3fc;
+  font-size: 16px;
+  display:inline-block;
+  padding:15px 20px;
+  cursor: pointer;
+  border-radius: 10px;
+  margin-inline: 20px;
 }
 .page h2{
   color:#000000
